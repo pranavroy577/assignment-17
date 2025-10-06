@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\web devlopment\\c#\\assingnment-17\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\migrations\\20251003044740_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\migrations\\20251003044740_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\assingnment-17.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\assingnment-17.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appsettings.json||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\appsettings.json||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|e:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{597A2D33-9A8E-4AE8-9BEB-2BC862240088}|assingnment-17\\assingnment-17.csproj|solutionrelative:assingnment-17\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251003044740_InitialCreate.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Migrations\\20251003044740_InitialCreate.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\Migrations\\20251003044740_InitialCreate.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Migrations\\20251003044740_InitialCreate.cs",
+              "RelativeToolTip": "assingnment-17\\Migrations\\20251003044740_InitialCreate.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:47:47.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "assingnment-17\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T04:46:51.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\Models\\Employee.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Models\\Employee.cs",
+              "RelativeToolTip": "assingnment-17\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:20:11.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\Models\\Student.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Models\\Student.cs",
+              "RelativeToolTip": "assingnment-17\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:19:41.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Models\\User.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\Models\\User.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Models\\User.cs",
+              "RelativeToolTip": "assingnment-17\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:18:49.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "assingnment-17.csproj",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\assingnment-17.csproj",
+              "RelativeDocumentMoniker": "assingnment-17\\assingnment-17.csproj",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\assingnment-17.csproj",
+              "RelativeToolTip": "assingnment-17\\assingnment-17.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T07:01:58.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\AppDbContext.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\AppDbContext.cs",
+              "RelativeToolTip": "assingnment-17\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:08:31.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appsettings.json",
+              "RelativeDocumentMoniker": "assingnment-17\\appsettings.json",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appsettings.json",
+              "RelativeToolTip": "assingnment-17\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T07:03:58.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appsettings.json",
+              "RelativeDocumentMoniker": "assingnment-17\\appsettings.json",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\appsettings.json",
+              "RelativeToolTip": "assingnment-17\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-30T06:58:30.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Program.cs",
+              "RelativeDocumentMoniker": "assingnment-17\\Program.cs",
+              "ToolTip": "E:\\web devlopment\\c#\\assingnment-17\\assingnment-17\\Program.cs",
+              "RelativeToolTip": "assingnment-17\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAmwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T06:43:03.066Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
